@@ -1,0 +1,6 @@
+{
+  "name": "Fog Chess",
+  "description": "Atmospheric Fog of War chess with drifting mist, king-capture Dark Rules, a fog-blind AI engine, Pass & Play privacy curtain, and post-game replay reveal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
